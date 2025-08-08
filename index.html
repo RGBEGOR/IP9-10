@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Вставь пропущенные слова — 1917 и Туркестан</title>
+
+<style>
+  :root{
+    --bg:#0f1220;--card:#171a2b;--text:#e9ecf1;--muted:#a6b0c2;
+    --marker:#fff3a6;--underline:#0fd6b8;--shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  *{box-sizing:border-box}html,body{height:100%}
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,"Inter",sans-serif;
+    background:radial-gradient(1200px 600px at 20% -10%,#1a1f36 0%,var(--bg) 60%) fixed;
+    color:var(--text);line-height:1.55;
+  }
+  .wrap{
+    max-width:min(1100px,92vw);margin:clamp(24px,4vw,40px) auto;
+    padding:clamp(18px,3vw,28px);
+    background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.0));
+    border:1px solid rgba(255,255,255,.06);border-radius:20px;box-shadow:var(--shadow);
+  }
+  h1{margin:0 0 8px;font-weight:800;font-size:clamp(22px,3.6vw,34px);display:flex;gap:.5em;align-items:center;flex-wrap:wrap}
+  h1 .emoji{filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+  .subtitle{margin:0 0 22px;color:var(--muted);font-size:clamp(14px,2.4vw,16px)}
+  .card{background:var(--card);border:1px solid rgba(255,255,255,.05);border-radius:16px;padding:clamp(14px,3vw,22px);overflow:hidden}
+
+  .para{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease;margin:12px 0;font-size:clamp(15px,2.6vw,18px)}
+  .para.show{opacity:1;transform:translateY(0)}
+
+  .blank{white-space:nowrap;display:inline-block;position:relative;padding:0 .12em;color:#93a1be}
+  .blank::after{content:"____________";letter-spacing:.05em;opacity:.65}
+  .blank.filled{
+    color:#0b1126;font-weight:700;
+    text-decoration:underline;text-decoration-color:var(--underline);
+    text-decoration-thickness:.2em;text-underline-offset:.15em;
+    background:linear-gradient(90deg,var(--marker),var(--marker)) no-repeat 0 70%/0% 1.05em;
+    transition:background-size .6s ease,color .15s ease;
+  }
+  .blank.filled.revealed{background-size:100% 1.05em}
+
+  .controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+  button{
+    appearance:none;border:none;background:#1f2440;color:var(--text);padding:10px 14px;border-radius:12px;
+    font-weight:600;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25);
+    transition:transform .12s ease,background .2s ease;
+  }
+  button:hover{transform:translateY(-1px);background:#232a4d}button:active{transform:translateY(0)}
+  .legend{margin-top:14px;font-size:14px;color:var(--muted)}
+  @media(max-width:520px){.wrap{padding:14px}.card{padding:14px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1><span class="emoji">🧠</span> Вставь пропущенные слова</h1>
+  <p class="subtitle">Сначала «пустые» места, затем ответы проявятся маркером и подчёркнутся зелёной линией.</p>
+
+  <section class="card" id="task">
+    <p class="para">
+      В результате революции <span class="blank" data-answer="1917"></span> года император
+      <span class="blank" data-answer="Николай"></span> <span class="blank" data-answer="II"></span> отрёкся от престола.
+    </p>
+
+    <p class="para">
+      В России установилось двоевластие:
+      <span class="blank" data-answer="Временное"></span> правительство и
+      <span class="blank" data-answer="Совет рабочих"></span> депутатов.
+    </p>
+
+    <p class="para">
+      2 марта 1917 года в Ташкенте был создан
+      <span class="blank" data-answer="Совет"></span>
+      <span class="blank" data-answer="рабочих"></span>
+      <span class="blank" data-answer="депутатов"></span>.
+    </p>
+
+    <p class="para">
+      7 апреля было создано временное управление —
+      <span class="blank" data-answer="Туркестанский"></span>
+      <span class="blank" data-answer="комитет"></span>.
+    </p>
+
+    <p class="para">
+      14 марта была образована политическая организация «
+      <span class="blank" data-answer="Шурои"></span>
+      <span class="blank" data-answer="Исломия"></span>».
+    </p>
+
+    <p class="para">
+      Газета этой организации называлась «
+      <span class="blank" data-answer="Шурои"></span>
+      <span class="blank" data-answer="ислом"></span>».
+    </p>
+
+    <p class="para">
+      На съезде мусульман был создан
+      <span class="blank" data-answer="Краймуссовет"></span> (мусульманский совет),
+      председатель — <span class="blank" data-answer="Мустафа"></span>
+      <span class="blank" data-answer="Чокай"></span>.
+    </p>
+
+    <p class="para">
+      В июне 1917 года улемы создали в Коканде организацию
+      <span class="blank" data-answer="Шурои"></span>
+      <span class="blank" data-answer="Уламо"></span>.
+    </p>
+
+    <p class="para">
+      Ташкентский филиал этой организации возглавил
+      <span class="blank" data-answer="Шерали"></span>
+      <span class="blank" data-answer="Лапин"></span>.
+    </p>
+
+    <p class="para">
+      Журналы, издаваемые Шурои Уламо: «
+      <span class="blank" data-answer="аль-Изох"></span>» и «
+      <span class="blank" data-answer="аль-Ислох"></span>».
+    </p>
+
+    <div class="controls">
+      <button id="replayBtn">🔁 Повторить анимацию</button>
+      <button id="skipBtn">⚡ Показать ответы</button>
+    </div>
+    <div class="legend">Маркер «скользит» по ответу; зелёная линия подчёркивает правильный вариант.</div>
+  </section>
+</main>
+
+<script>
+(function(){
+  const box=document.getElementById('task');
+  const paras=[...box.querySelectorAll('.para')];
+  const blanks=()=>[...box.querySelectorAll('.blank')];
+  const wait=ms=>new Promise(r=>setTimeout(r,ms));
+
+  function reset(){
+    paras.forEach(p=>p.classList.remove('show'));
+    blanks().forEach(b=>{ b.classList.remove('filled','revealed'); b.textContent=''; });
+  }
+
+  async function play(){
+    reset();
+    for(const p of paras){ await wait(180); p.classList.add('show'); }
+    await wait(600);
+    for(const b of blanks()){
+      b.classList.add('filled');
+      b.textContent=b.dataset.answer||'';
+      requestAnimationFrame(()=>requestAnimationFrame(()=>b.classList.add('revealed')));
+      await wait(420);
+    }
+  }
+
+  function showAll(){
+    paras.forEach(p=>p.classList.add('show'));
+    blanks().forEach(b=>{ b.classList.add('filled','revealed'); b.textContent=b.dataset.answer||''; });
+  }
+
+  document.getElementById('replayBtn').onclick=play;
+  document.getElementById('skipBtn').onclick=showAll;
+  window.addEventListener('load',play,{once:true});
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
